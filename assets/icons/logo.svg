@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="My Work Logo">
+  <defs>
+    <linearGradient id="mw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="48%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4338CA"/>
+    </linearGradient>
+    <linearGradient id="mw-shine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="mw-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#1E3A8A" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded Square Background -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#mw-bg)"/>
+  <rect x="16" y="16" width="480" height="240" rx="112" fill="url(#mw-shine)"/>
+  <rect x="20" y="20" width="472" height="472" rx="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="4"/>
+
+  <!-- Subtle Calendar / Checklist Card -->
+  <g filter="url(#mw-shadow)">
+    <rect x="108" y="122" width="272" height="276" rx="44" fill="#FFFFFF" fill-opacity="0.97"/>
+    <!-- Top Calendar Header Band -->
+    <path d="M108 166C108 141.7 127.7 122 152 122H336C360.3 122 380 141.7 380 166V184H108V166Z" fill="#DBEAFE"/>
+    <!-- Calendar Rings -->
+    <rect x="166" y="96" width="26" height="54" rx="13" fill="#FFFFFF"/>
+    <rect x="296" y="96" width="26" height="54" rx="13" fill="#FFFFFF"/>
+    <rect x="172" y="102" width="14" height="42" rx="7" fill="#2563EB"/>
+    <rect x="302" y="102" width="14" height="42" rx="7" fill="#2563EB"/>
+
+    <!-- Checklist Lines -->
+    <rect x="150" y="220" width="128" height="18" rx="9" fill="#CBD5E1"/>
+    <rect x="150" y="258" width="90" height="16" rx="8" fill="#E2E8F0"/>
+
+    <!-- Bold Primary Checkmark -->
+    <path d="M158 312L208 356L324 236" fill="none" stroke="#2563EB" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Clock Reminder Badge (Bottom Right) -->
+  <g filter="url(#mw-shadow)">
+    <circle cx="364" cy="364" r="76" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="14"/>
+    <circle cx="364" cy="364" r="56" fill="#2563EB" opacity="0.45"/>
+    <!-- Clock Hands -->
+    <path d="M364 328V366L392 382" fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="364" cy="364" r="7" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+{
+  "name": "My Work — ব্যক্তিগত কাজ ও রিমাইন্ডার",
+  "short_name": "My Work",
+  "description": "আপনার দায়িত্ব আর কখনো ভুলবেন না। দৈনন্দিন কাজ পরিচালনা ও স্মার্ট রিমাইন্ডারের আধুনিক বাংলা PWA অ্যাপ।",
+  "lang": "bn-BD",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8FAFC",
+  "theme_color": "#2563EB",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "নতুন কাজ যোগ করুন",
+      "short_name": "নতুন কাজ",
+      "url": "/tasks/add",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "বাকি থাকা কাজ",
+      "short_name": "বাকি কাজ",
+      "url": "/pending",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

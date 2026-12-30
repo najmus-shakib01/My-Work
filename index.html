@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bn" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>My Work — আপনার দায়িত্ব আর কখনো ভুলবেন না</title>
+  <meta name="description" content="My Work হলো একটি আধুনিক বাংলা ব্যক্তিগত কাজ ও রিমাইন্ডার ম্যানেজমেন্ট PWA অ্যাপ। আপনার দায়িত্ব, কাজের অগ্রগতি ও সময়সীমা সহজেই পরিচালনা করুন।" />
+  <meta name="theme-color" content="#2563EB" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="My Work" />
+
+  <!-- Icons & Manifest -->
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon.png" />
+
+  <!-- Bengali-friendly Typography (gracefully falls back offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Local Stylesheets (100% offline-ready) -->
+  <link rel="stylesheet" href="/css/themes.css" />
+  <link rel="stylesheet" href="/css/animations.css" />
+  <link rel="stylesheet" href="/css/styles.css" />
+
+  <!-- Prevent theme flash before app JS loads -->
+  <script>
+    (function () {
+      try {
+        var pref = localStorage.getItem('mw_theme') || 'light';
+        var resolved = pref;
+        if (pref === 'system') {
+          resolved = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', resolved);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', resolved === 'dark' ? '#0F172A' : '#2563EB');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside id="sidebar-root" class="sidebar" aria-label="প্রধান নেভিগেশন"></aside>
+
+    <div class="main-wrapper">
+      <header id="topbar-root" class="topbar"></header>
+      <main id="main-content" class="main-content" tabindex="-1"></main>
+    </div>
+
+    <nav id="bottom-nav-root" class="bottom-nav" aria-label="মোবাইল নেভিগেশন"></nav>
+  </div>
+
+  <!-- Portal containers for Modals & Toasts -->
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <div style="padding:24px;text-align:center;font-family:'Hind Siliguri',sans-serif;">
+      My Work ব্যবহার করতে অনুগ্রহ করে আপনার ব্রাউজারে JavaScript চালু করুন।
+    </div>
+  </noscript>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
