@@ -88,11 +88,11 @@
 Service Worker এবং ES Modules সঠিকভাবে কাজ করার জন্য একটি লোকাল HTTP সার্ভার ব্যবহার করুন (যেমন `npx serve` অথবা `python -m http.server`):
 
 ```bash
-# Node.js দিয়ে:
-npx serve .
+# Node.js দিয়ে (SPA রাউটিং সাপোর্টসহ -s ফ্ল্যাগ দিন):
+npx serve -s .
 
-# অথবা Python দিয়ে:
-python -m http.server 8000
+# অথবা Vercel CLI দিয়ে:
+npx vercel dev
 ```
 
 এরপর ব্রাউজারে `http://localhost:8000` (বা সার্ভারের প্রদর্শিত ঠিকানা) খুলুন।
